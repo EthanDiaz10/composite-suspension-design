@@ -1,0 +1,29 @@
+{
+  "_note": "Typical datasheet-level properties for early design. Every value here is a STARTING POINT: replace it with the supplier's datasheet for the exact product before trusting a margin. Units: GPa, MPa, kg/m^3, mm.",
+  "steel_4130": {
+    "name": "AISI 4130 chromoly, normalised (the current links)",
+    "e_gpa": 205.0, "yield_mpa": 435.0, "density_kg_m3": 7850.0,
+    "_source": "Same values as suspension-kinematics data/load_cases.json"
+  },
+  "al_7075_t6": {
+    "name": "Aluminium 7075-T6 (insert option)",
+    "e_gpa": 71.7, "yield_mpa": 503.0, "density_kg_m3": 2810.0, "cte_per_k": 23.4e-6
+  },
+  "ti_6al4v": {
+    "name": "Titanium Ti-6Al-4V, annealed (insert option)",
+    "e_gpa": 114.0, "yield_mpa": 880.0, "density_kg_m3": 4430.0, "cte_per_k": 8.6e-6
+  },
+  "cfrp_ud_t700": {
+    "name": "Standard-modulus carbon (T700-class) / 120 C epoxy unidirectional prepreg",
+    "e1_gpa": 135.0, "e2_gpa": 8.5, "g12_gpa": 4.8, "nu12": 0.30,
+    "xt_mpa": 2200.0, "xc_mpa": 1300.0, "yt_mpa": 50.0, "yc_mpa": 200.0, "s12_mpa": 80.0,
+    "density_kg_m3": 1550.0, "ply_thickness_mm": 0.15,
+    "cte1_per_k": -0.3e-6, "cte2_per_k": 30e-6,
+    "_note": "Room-temperature dry values. D2 applies knockdowns for hot/wet, impact and manufacturing defects (see data/requirements.json)."
+  },
+  "adhesive_toughened_epoxy": {
+    "name": "Toughened two-part structural epoxy paste (aerospace/motorsport class)",
+    "shear_modulus_gpa": 0.8, "lap_shear_mpa": 30.0, "bondline_mm": 0.15,
+    "_note": "PLACEHOLDER class values. D3 picks a real product and uses its datasheet."
+  }
+}

@@ -1,0 +1,13 @@
+axle,member,od_mm,wall_mm,length_mm,max_tension_n,tension_case,max_compression_n,compression_case,sf_tension,sf_buckling,sf_rod_end
+front,upper_front,19.05,1.65,293.8,588.1,cornering (outside),1828.9,braking,66.71,18.85,10.94
+front,upper_rear,19.05,1.65,293.2,1920.2,braking_cornering (outside),131.9,bump,20.43,261.53,10.42
+front,lower_front,19.05,1.65,401.0,5029.8,braking,1575.7,cornering (outside),7.80,19.26,3.98
+front,lower_rear,19.05,1.65,403.9,1083.8,bump,5202.2,braking_cornering (outside),36.20,5.81,3.84
+front,tie_rod,15.875,1.65,391.5,1169.1,braking_cornering (outside),172.5,braking_cornering (inside),27.44,126.20,12.83
+front,pushrod,15.875,1.24,407.5,0.0,-,2702.5,bump,inf,6.14,5.55
+rear,upper_front,19.05,1.65,289.0,702.6,cornering (outside),858.7,acceleration,55.84,40.32,23.29
+rear,upper_rear,19.05,1.65,286.8,1192.2,braking_cornering (outside),201.9,bump,32.91,171.80,16.78
+rear,lower_front,19.05,1.65,400.5,2299.2,braking_cornering (outside),1032.3,acceleration,17.06,29.43,8.70
+rear,lower_rear,19.05,1.65,394.5,1357.9,bump,2530.3,braking_cornering (outside),28.89,12.11,7.90
+rear,tie_rod,15.875,1.65,368.7,762.9,acceleration,561.0,cornering (outside),42.04,40.87,19.66
+rear,pushrod,15.875,1.24,398.6,0.0,-,3095.6,bump,inf,5.47,4.85
