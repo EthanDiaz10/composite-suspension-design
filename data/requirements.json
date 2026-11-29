@@ -1,0 +1,12 @@
+{
+  "_note": "Design rules for every part in this repo. These are choices, not facts: D1 explains each one and you can change them.",
+  "safety_factor": 1.5,
+  "_safety_factor_note": "Same as suspension-kinematics. Applied to the worst peak load case (cornering, braking, combined, acceleration, 3 g bump).",
+  "composite_knockdown": 0.65,
+  "_composite_knockdown_note": "Composite allowables are multiplied by this to cover hot/wet conditions (~0.85), barely visible impact damage (~0.85) and manufacturing scatter (~0.9). 0.85 x 0.85 x 0.9 = 0.65.",
+  "bond_safety_factor": 2.0,
+  "_bond_safety_factor_note": "Bonded joints get a bigger factor than the laminate because their strength depends on surface prep and is hard to inspect.",
+  "buckling_length_factor": 1.0,
+  "stiffness_target": "match_steel_axial",
+  "_stiffness_target_note": "Each carbon link must be at least as stiff in tension/compression as the steel link it replaces, so the kinematics and compliance steer stay as designed in suspension-kinematics."
+}

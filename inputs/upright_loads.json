@@ -1,0 +1,1171 @@
+{
+  "_note": "Forces ON the upright (N) at each joint, per load case, from `suspkin loads`. Axes and points as in the hardpoints file (mm, +X forward, +Y left/outboard, +Z up). For a stress check: put these forces on the joint holes (UBJ, LBJ, RTO, and PRO if the pushrod is on the upright) and fix the wheel bearing bore; the bore's reaction is then the tyre load. Tyre forces are listed under 'tyre' for reference.",
+  "units": {
+    "force": "N",
+    "length": "mm"
+  },
+  "corners": {
+    "front": {
+      "name": "Optimised FSAE-style front corner (front-left)",
+      "upright_points_mm": {
+        "UBJ": [
+          -8.0,
+          555.0,
+          327.76
+        ],
+        "LBJ": [
+          5.0,
+          575.0,
+          142.535
+        ],
+        "RTO": [
+          68.0,
+          585.0,
+          150.0
+        ],
+        "WC": [
+          0.0,
+          610.0,
+          228.0
+        ],
+        "CP": [
+          0.0,
+          610.0,
+          0.0
+        ]
+      },
+      "cases": {
+        "cornering (outside)": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": -1909.7,
+            "fz_n": 1193.6,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -39.5,
+              -1182.9,
+              -231.6
+            ],
+            "LBJ": [
+              47.1,
+              4083.2,
+              -891.9
+            ],
+            "RTO": [
+              -7.6,
+              -990.6,
+              -70.1
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": 588.1,
+            "upper_rear": 721.7,
+            "lower_front": -1575.7,
+            "lower_rear": -1606.3,
+            "tie_rod": 993.1,
+            "pushrod": -1591.5
+          }
+        },
+        "cornering (inside)": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": 155.9,
+            "fz_n": 97.4,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -2.3,
+              132.3,
+              25.6
+            ],
+            "LBJ": [
+              1.6,
+              -378.2,
+              -129.4
+            ],
+            "RTO": [
+              0.7,
+              90.0,
+              6.4
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -74.3,
+            "upper_rear": -72.2,
+            "lower_front": 262.2,
+            "lower_rear": 240.1,
+            "tie_rod": -90.2,
+            "pushrod": -142.0
+          }
+        },
+        "braking": {
+          "tyre": {
+            "fx_n": -1690.6,
+            "fy_n": 0.0,
+            "fz_n": 1056.6,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -1339.5,
+              218.5,
+              -15.8
+            ],
+            "LBJ": [
+              3033.8,
+              251.0,
+              -1007.6
+            ],
+            "RTO": [
+              -3.6,
+              -469.5,
+              -33.2
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -1828.9,
+            "upper_rear": 1583.4,
+            "lower_front": 5029.8,
+            "lower_rear": -4382.3,
+            "tie_rod": 470.7,
+            "pushrod": -1319.6
+          }
+        },
+        "braking_cornering (outside)": {
+          "tyre": {
+            "fx_n": -1435.5,
+            "fy_n": -1435.5,
+            "fz_n": 1305.0,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -1153.2,
+              -793.4,
+              -204.3
+            ],
+            "LBJ": [
+              2597.6,
+              3395.0,
+              -1018.1
+            ],
+            "RTO": [
+              -9.0,
+              -1166.2,
+              -82.5
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -1044.6,
+            "upper_rear": 1920.2,
+            "lower_front": 2750.7,
+            "lower_rear": -5202.2,
+            "tie_rod": 1169.1,
+            "pushrod": -1633.8
+          }
+        },
+        "braking_cornering (inside)": {
+          "tyre": {
+            "fx_n": -606.5,
+            "fy_n": 606.5,
+            "fz_n": 551.3,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -483.6,
+              555.2,
+              86.9
+            ],
+            "LBJ": [
+              1088.8,
+              -1333.7,
+              -650.4
+            ],
+            "RTO": [
+              1.3,
+              172.0,
+              12.2
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -917.4,
+            "upper_rear": 301.3,
+            "lower_front": 2682.9,
+            "lower_rear": -753.4,
+            "tie_rod": -172.5,
+            "pushrod": -737.4
+          }
+        },
+        "acceleration": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": 0.0,
+            "fz_n": 388.5,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -11.0,
+              71.3,
+              13.4
+            ],
+            "LBJ": [
+              10.9,
+              -89.5,
+              -403.2
+            ],
+            "RTO": [
+              0.1,
+              18.2,
+              1.3
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -52.5,
+            "upper_rear": -26.5,
+            "lower_front": 266.5,
+            "lower_rear": 217.5,
+            "tie_rod": -18.3,
+            "pushrod": -542.2
+          }
+        },
+        "bump": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": 0.0,
+            "fz_n": 1936.5,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -54.8,
+              355.4,
+              66.7
+            ],
+            "LBJ": [
+              54.1,
+              -446.2,
+              -2009.6
+            ],
+            "RTO": [
+              0.7,
+              90.8,
+              6.4
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -261.8,
+            "upper_rear": -131.9,
+            "lower_front": 1328.0,
+            "lower_rear": 1083.8,
+            "tie_rod": -91.1,
+            "pushrod": -2702.5
+          }
+        }
+      },
+      "rocker": {
+        "_note": "Forces ON the rocker (N) at PRI (pushrod), SHR (damper), ARL (bar drop link) and RKP (pivot reaction); they add up to zero. Damper / link / pushrod forces are + in tension. The bar's share of the roll part of the load is bar_roll_share.",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_mm": {
+          "PRO": [
+            5.0,
+            540.0,
+            154.54
+          ],
+          "PRI": [
+            5.0,
+            262.5,
+            453.0
+          ],
+          "RKP": [
+            5.0,
+            225.0,
+            420.0
+          ],
+          "SHR": [
+            5.0,
+            234.6,
+            474.2
+          ],
+          "SHC": [
+            5.0,
+            34.6,
+            474.2
+          ],
+          "ARL": [
+            5.0,
+            200.0,
+            405.0
+          ],
+          "ARA": [
+            5.0,
+            200.0,
+            330.0
+          ],
+          "ARP": [
+            -75.0,
+            200.0,
+            330.0
+          ]
+        },
+        "bar_roll_share": 0.4142,
+        "bearing_spacing_mm": 40.0,
+        "cases": {
+          "static (ride height)": {
+            "pushrod_n": -900.8,
+            "damper_n": -829.9,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -613.4,
+                659.7
+              ],
+              "SHR": [
+                -0.0,
+                829.9,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -216.5,
+                -659.7
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              347.2,
+              347.2
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "cornering (outside)": {
+            "pushrod_n": -1591.5,
+            "damper_n": -1189.6,
+            "arb_link_n": -599.7,
+            "bar_torque_nm": 47.97,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -1083.7,
+                1165.5
+              ],
+              "SHR": [
+                -0.0,
+                1189.6,
+                -0.0
+              ],
+              "ARL": [
+                -0.0,
+                -0.0,
+                599.7
+              ],
+              "RKP": [
+                -0.0,
+                -105.9,
+                -1765.2
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              884.2,
+              884.2
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "cornering (inside)": {
+            "pushrod_n": -142.0,
+            "damper_n": -407.4,
+            "arb_link_n": 599.7,
+            "bar_torque_nm": -47.97,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -96.7,
+                104.0
+              ],
+              "SHR": [
+                -0.0,
+                407.4,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -599.7
+              ],
+              "RKP": [
+                -0.0,
+                -310.7,
+                495.7
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              292.5,
+              292.5
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking": {
+            "pushrod_n": -1319.6,
+            "damper_n": -1215.8,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -898.6,
+                966.4
+              ],
+              "SHR": [
+                -0.0,
+                1215.8,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -317.2,
+                -966.4
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              508.6,
+              508.6
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking_cornering (outside)": {
+            "pushrod_n": -1633.8,
+            "damper_n": -1334.2,
+            "arb_link_n": -370.8,
+            "bar_torque_nm": 29.67,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -1112.5,
+                1196.5
+              ],
+              "SHR": [
+                -0.0,
+                1334.2,
+                -0.0
+              ],
+              "ARL": [
+                -0.0,
+                -0.0,
+                370.8
+              ],
+              "RKP": [
+                -0.0,
+                -221.7,
+                -1567.4
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              791.5,
+              791.5
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking_cornering (inside)": {
+            "pushrod_n": -737.4,
+            "damper_n": -850.4,
+            "arb_link_n": 370.8,
+            "bar_torque_nm": -29.67,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -502.1,
+                540.0
+              ],
+              "SHR": [
+                -0.0,
+                850.4,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -370.8
+              ],
+              "RKP": [
+                -0.0,
+                -348.3,
+                -169.2
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              193.6,
+              193.6
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "acceleration": {
+            "pushrod_n": -542.2,
+            "damper_n": -499.5,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -369.2,
+                397.1
+              ],
+              "SHR": [
+                -0.0,
+                499.5,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -130.3,
+                -397.1
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              209.0,
+              209.0
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "bump": {
+            "pushrod_n": -2702.5,
+            "damper_n": -2489.8,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -1840.2,
+                1979.2
+              ],
+              "SHR": [
+                -0.0,
+                2489.8,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -649.6,
+                -1979.2
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              1041.5,
+              1041.5
+            ],
+            "pivot_axial_n": -0.0
+          }
+        }
+      }
+    },
+    "rear": {
+      "name": "Optimised FSAE-style rear corner (rear-left)",
+      "upright_points_mm": {
+        "UBJ": [
+          0.0,
+          550.0,
+          328.228
+        ],
+        "LBJ": [
+          0.0,
+          570.0,
+          145.0
+        ],
+        "RTO": [
+          -70.0,
+          565.0,
+          150.0
+        ],
+        "WC": [
+          0.0,
+          600.0,
+          228.0
+        ],
+        "CP": [
+          0.0,
+          600.0,
+          0.0
+        ]
+      },
+      "cases": {
+        "cornering (outside)": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": -1972.4,
+            "fz_n": 1232.8,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -11.9,
+              -1349.7,
+              -233.6
+            ],
+            "LBJ": [
+              11.9,
+              2762.0,
+              -1030.2
+            ],
+            "RTO": [
+              0.0,
+              560.2,
+              31.1
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": 702.6,
+            "upper_rear": 791.5,
+            "lower_front": -798.5,
+            "lower_rear": -971.3,
+            "tie_rod": -561.0,
+            "pushrod": -1633.1
+          }
+        },
+        "cornering (inside)": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": 356.8,
+            "fz_n": 223.0,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              2.1,
+              315.9,
+              54.6
+            ],
+            "LBJ": [
+              -2.1,
+              -571.4,
+              -272.0
+            ],
+            "RTO": [
+              0.0,
+              -101.3,
+              -5.6
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -165.2,
+            "upper_rear": -184.4,
+            "lower_front": 390.7,
+            "lower_rear": 453.1,
+            "tie_rod": 101.5,
+            "pushrod": -336.9
+          }
+        },
+        "braking": {
+          "tyre": {
+            "fx_n": -506.8,
+            "fy_n": 0.0,
+            "fz_n": 316.8,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -403.2,
+              50.2,
+              -11.2
+            ],
+            "LBJ": [
+              910.1,
+              -152.2,
+              -311.2
+            ],
+            "RTO": [
+              0.0,
+              102.0,
+              5.7
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -533.3,
+            "upper_rear": 473.9,
+            "lower_front": 1637.6,
+            "lower_rear": -1114.3,
+            "tie_rod": -102.2,
+            "pushrod": -482.0
+          }
+        },
+        "braking_cornering (outside)": {
+          "tyre": {
+            "fx_n": -871.6,
+            "fy_n": -871.6,
+            "fz_n": 792.4,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -698.7,
+              -557.9,
+              -130.7
+            ],
+            "LBJ": [
+              1570.3,
+              1006.6,
+              -685.1
+            ],
+            "RTO": [
+              0.0,
+              422.9,
+              23.4
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -581.3,
+            "upper_rear": 1192.2,
+            "lower_front": 2299.2,
+            "lower_rear": -2530.3,
+            "tie_rod": -423.6,
+            "pushrod": -1129.2
+          }
+        },
+        "braking_cornering (inside)": {
+          "tyre": {
+            "fx_n": -108.0,
+            "fy_n": 108.0,
+            "fz_n": 98.1,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -85.2,
+              100.3,
+              13.1
+            ],
+            "LBJ": [
+              193.2,
+              -199.4,
+              -110.8
+            ],
+            "RTO": [
+              0.0,
+              -8.9,
+              -0.5
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -160.4,
+            "upper_rear": 48.5,
+            "lower_front": 446.7,
+            "lower_rear": -123.2,
+            "tie_rod": 8.9,
+            "pushrod": -152.4
+          }
+        },
+        "acceleration": {
+          "tyre": {
+            "fx_n": 1373.4,
+            "fy_n": 0.0,
+            "fz_n": 984.9,
+            "fx_acts_at": "WC"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -606.0,
+              183.0,
+              1.7
+            ],
+            "LBJ": [
+              -767.4,
+              578.7,
+              -944.4
+            ],
+            "RTO": [
+              0.0,
+              -761.7,
+              -42.2
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -858.7,
+            "upper_rear": 650.2,
+            "lower_front": -1032.3,
+            "lower_rear": 1325.0,
+            "tie_rod": 762.9,
+            "pushrod": -1304.3
+          }
+        },
+        "bump": {
+          "tyre": {
+            "fx_n": 0.0,
+            "fy_n": 0.0,
+            "fz_n": 2183.7,
+            "fx_acts_at": "CP"
+          },
+          "joint_forces_on_upright_n": {
+            "UBJ": [
+              -0.0,
+              350.9,
+              60.6
+            ],
+            "LBJ": [
+              -0.0,
+              -350.9,
+              -2244.3
+            ],
+            "RTO": [
+              0.0,
+              -0.0,
+              -0.0
+            ]
+          },
+          "link_forces_n_tension_positive": {
+            "upper_front": -186.6,
+            "upper_rear": -201.9,
+            "lower_front": 1205.4,
+            "lower_rear": 1357.9,
+            "tie_rod": 0.0,
+            "pushrod": -3095.6
+          }
+        }
+      },
+      "rocker": {
+        "_note": "Forces ON the rocker (N) at PRI (pushrod), SHR (damper), ARL (bar drop link) and RKP (pivot reaction); they add up to zero. Damper / link / pushrod forces are + in tension. The bar's share of the roll part of the load is bar_roll_share.",
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "points_mm": {
+          "PRO": [
+            5.0,
+            530.0,
+            157.5
+          ],
+          "PRI": [
+            5.0,
+            262.5,
+            453.0
+          ],
+          "RKP": [
+            5.0,
+            225.0,
+            420.0
+          ],
+          "SHR": [
+            5.0,
+            234.6,
+            474.2
+          ],
+          "SHC": [
+            5.0,
+            34.6,
+            474.2
+          ],
+          "ARL": [
+            5.0,
+            200.0,
+            405.0
+          ],
+          "ARA": [
+            5.0,
+            200.0,
+            330.0
+          ],
+          "ARP": [
+            -75.0,
+            200.0,
+            330.0
+          ]
+        },
+        "bar_roll_share": 0.2758,
+        "bearing_spacing_mm": 40.0,
+        "cases": {
+          "static (ride height)": {
+            "pushrod_n": -1031.9,
+            "damper_n": -950.9,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -692.5,
+                765.0
+              ],
+              "SHR": [
+                -0.0,
+                950.9,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -258.4,
+                -765.0
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              403.7,
+              403.7
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "cornering (outside)": {
+            "pushrod_n": -1633.1,
+            "damper_n": -1340.2,
+            "arb_link_n": -357.1,
+            "bar_torque_nm": 28.57,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -1096.0,
+                1210.7
+              ],
+              "SHR": [
+                -0.0,
+                1340.2,
+                -0.0
+              ],
+              "ARL": [
+                -0.0,
+                -0.0,
+                357.1
+              ],
+              "RKP": [
+                -0.0,
+                -244.3,
+                -1567.8
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              793.3,
+              793.3
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "cornering (inside)": {
+            "pushrod_n": -336.9,
+            "damper_n": -475.2,
+            "arb_link_n": 357.1,
+            "bar_torque_nm": -28.57,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -226.1,
+                249.7
+              ],
+              "SHR": [
+                -0.0,
+                475.2,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -357.1
+              ],
+              "RKP": [
+                -0.0,
+                -249.1,
+                107.3
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              135.6,
+              135.6
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking": {
+            "pushrod_n": -482.0,
+            "damper_n": -444.2,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -323.5,
+                357.3
+              ],
+              "SHR": [
+                -0.0,
+                444.2,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -120.7,
+                -357.3
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              188.6,
+              188.6
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking_cornering (outside)": {
+            "pushrod_n": -1129.2,
+            "damper_n": -916.5,
+            "arb_link_n": -269.1,
+            "bar_torque_nm": 21.53,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -757.8,
+                837.2
+              ],
+              "SHR": [
+                -0.0,
+                916.5,
+                -0.0
+              ],
+              "ARL": [
+                -0.0,
+                -0.0,
+                269.1
+              ],
+              "RKP": [
+                -0.0,
+                -158.7,
+                -1106.3
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              558.8,
+              558.8
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "braking_cornering (inside)": {
+            "pushrod_n": -152.4,
+            "damper_n": -264.6,
+            "arb_link_n": 269.1,
+            "bar_torque_nm": -21.53,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -102.3,
+                113.0
+              ],
+              "SHR": [
+                -0.0,
+                264.6,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -269.1
+              ],
+              "RKP": [
+                -0.0,
+                -162.3,
+                156.1
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              112.6,
+              112.6
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "acceleration": {
+            "pushrod_n": -1304.3,
+            "damper_n": -1202.0,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -875.4,
+                967.0
+              ],
+              "SHR": [
+                -0.0,
+                1202.0,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -326.6,
+                -967.0
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              510.3,
+              510.3
+            ],
+            "pivot_axial_n": -0.0
+          },
+          "bump": {
+            "pushrod_n": -3095.6,
+            "damper_n": -2852.7,
+            "arb_link_n": 0.0,
+            "bar_torque_nm": -0.0,
+            "forces_on_rocker_n": {
+              "PRI": [
+                0.0,
+                -2077.5,
+                2295.0
+              ],
+              "SHR": [
+                -0.0,
+                2852.7,
+                -0.0
+              ],
+              "ARL": [
+                0.0,
+                0.0,
+                -0.0
+              ],
+              "RKP": [
+                -0.0,
+                -775.2,
+                -2295.0
+              ]
+            },
+            "pivot_bearing_radial_n": [
+              1211.2,
+              1211.2
+            ],
+            "pivot_axial_n": -0.0
+          }
+        }
+      }
+    }
+  }
+}
