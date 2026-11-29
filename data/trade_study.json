@@ -1,0 +1,113 @@
+{
+  "_note": "D1 concept trade study. Every link is sized in each concept to meet the same brief (design loads, buckling, steel axial stiffness), then the concepts are compared. Mass is calculated; the other scores are engineering judgement, explained in docs/d1-trade-study.md. Change anything here and re-run `susdesign trade`.",
+  "stiffness_fraction": 1.0,
+  "_stiffness_fraction_note": "1.0 = each new link must be at least as stiff axially as today's steel link. Lower it (e.g. 0.8) to see what relaxing that costs in compliance and saves in mass.",
+  "metal_tube_sizes": {
+    "od_mm": [
+      12.7,
+      15.875,
+      19.05,
+      22.225,
+      25.4,
+      28.575,
+      31.75
+    ],
+    "wall_mm": [
+      0.89,
+      1.24,
+      1.65,
+      2.11,
+      2.41,
+      3.18
+    ],
+    "_note": "Common imperial aerospace tube sizes (1/2 to 1-1/4 in OD, 0.035 to 0.125 in wall)."
+  },
+  "cfrp_tube": {
+    "od_mm": [
+      16.0,
+      19.0,
+      22.0,
+      25.0,
+      28.0,
+      32.0
+    ],
+    "outer_plies": [
+      45,
+      -45
+    ],
+    "min_zero_plies": 2,
+    "max_zero_plies": 20,
+    "_note": "Roll-wrapped prepreg tube on a steel mandrel: +/-45 wrap for torsion, handling and impact, then 0 degree plies along the tube for axial stiffness. The stack is [+45/-45/0n/-45/+45]. D2 refines this (90 degree hoop plies at the inserts, drop-offs)."
+  },
+  "concepts": {
+    "steel": {
+      "label": "4130 steel tube, welded threaded bungs (today's sizes)",
+      "material": "steel_4130",
+      "tube": "as_built",
+      "end_fitting_g": 18.0,
+      "scores": {
+        "cost": 5,
+        "manufacture": 4,
+        "damage_tolerance": 5,
+        "inspection": 5
+      }
+    },
+    "aluminium": {
+      "label": "7075-T6 tube, bonded aluminium inserts",
+      "material": "al_7075_t6",
+      "tube": "metal",
+      "end_fitting_g": 14.0,
+      "scores": {
+        "cost": 4,
+        "manufacture": 4,
+        "damage_tolerance": 3,
+        "inspection": 3
+      }
+    },
+    "titanium": {
+      "label": "Ti-6Al-4V tube, welded titanium bungs",
+      "material": "ti_6al4v",
+      "tube": "metal",
+      "end_fitting_g": 11.0,
+      "scores": {
+        "cost": 1,
+        "manufacture": 1,
+        "damage_tolerance": 5,
+        "inspection": 4
+      }
+    },
+    "cfrp_tube": {
+      "label": "Roll-wrapped carbon tube, bonded titanium inserts",
+      "material": "cfrp_ud_t700",
+      "tube": "cfrp",
+      "end_fitting_g": 22.0,
+      "scores": {
+        "cost": 3,
+        "manufacture": 4,
+        "damage_tolerance": 2,
+        "inspection": 2
+      }
+    }
+  },
+  "_end_fitting_note": "Mass of ONE end fitting (bung or insert, without the rod end, which is the same for every concept). Placeholder estimates: bonded inserts need a 20-30 mm bond length so they are longer than weld-in bungs. D3 sizes the real inserts.",
+  "_qualitative_only": {
+    "cfrp_moulded": "One-piece moulded carbon A-arm (aerofoil section, co-cured inserts). Lightest and most F1-like, but needs a matched metal mould per arm (eight different arms): tooling cost an order of magnitude higher, so it's not scored. Revisit for the monocoque project."
+  },
+  "weights": {
+    "mass": 0.35,
+    "cost": 0.15,
+    "manufacture": 0.2,
+    "damage_tolerance": 0.15,
+    "inspection": 0.15,
+    "_note": "Scores are 1 (poor) to 5 (best). Mass is scored from the calculated whole-car link mass: the lightest concept gets 5, and each concept gets 5 x lightest / its mass."
+  },
+  "_scores_note": "Judgement scores, 1 (poor) to 5 (best), explained in docs/d1-trade-study.md. manufacture: steel and titanium need a welding jig and TIG skill (titanium also full inert-gas shielding); bonded aluminium and carbon need a bonding jig and careful surface prep but no welding. damage_tolerance and inspection: carbon can hide impact damage under an intact surface and bonds can't be checked by eye.",
+  "sensitivity": {
+    "stiffness_fractions": [
+      1.0,
+      0.75,
+      0.5
+    ],
+    "_note": "Also re-sizes every concept at these stiffness fractions, to show what the stiffness rule costs."
+  }
+}
